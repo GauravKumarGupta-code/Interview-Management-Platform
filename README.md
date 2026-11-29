@@ -63,3 +63,4 @@ src/
 
 
 > This project is going to have multiple branches
+> It's a main branch
