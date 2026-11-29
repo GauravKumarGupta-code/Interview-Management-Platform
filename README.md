@@ -60,3 +60,6 @@ src/
 ├── styles/              # Modular CSS3 design system (variables, global, components, responsive)
 └── utils/               # Eligibility engine, form/PDF validation, formatting helpers
 ```
+
+
+> This project is going to have multiple branches
